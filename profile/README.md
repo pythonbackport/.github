@@ -1,5 +1,7 @@
 ## pythonbackport™
 
+[Support something...](https://ko-fi.com/aiwonderland_github)
+
 Python [^1] Backporting!!! [See us on Discord](https://discord.gg/kThZX7bfP)
 
 About the Trademark[^2]
